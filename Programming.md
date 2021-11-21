@@ -13,5 +13,6 @@
 * `GLUA (Garry's mod programming language); 6 Years of experience`
 * `Lua; 7 Years of experience`
 * `Java; 4 Years of experience`
+* `C++; 2 Years of experience`
 * `C#; 2 Years of experience`
 * `Batch; 5 Years of experience`
