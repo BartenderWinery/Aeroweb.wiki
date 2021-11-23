@@ -1,7 +1,7 @@
 Welcome to the TXT version of the Aeroweb website; https://aeroweb.netlify.app.
 
 ***
-# A list of my known languages;
+# A list of my known languages
 * `Html`
 * `CSS`
 * `Javascript`
